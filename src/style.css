@@ -1,0 +1,58 @@
+/* Brand tokens + Bootstrap 5 overrides */
+:root {
+  --brand: #2b1d02;
+  --brand-2: #4a3305;
+  --accent: #e08a2c;
+  --accent-hover: #c9761d;
+  --accent-soft: #fcefdf;
+  --bg: #f7f4ef;
+  --surface: #fff;
+  --ink: #1f1a14;
+  --muted: #8a7f73;
+  --line: rgba(31, 26, 20, 0.08);
+
+  /* Khmer text: Khmer OS Siemreap (local) → Siemreap (Google Fonts) */
+  --khmer: 'Khmer OS Siemreap', 'Siemreap', sans-serif;
+
+  /* Sticky category bar height (used for scroll offsets) */
+  --nav-h: 64px;
+
+  --shadow-sm: 0 1px 2px rgba(31, 26, 20, 0.05), 0 4px 14px rgba(31, 26, 20, 0.06);
+  --shadow-lg: 0 14px 34px rgba(31, 26, 20, 0.16);
+
+  --bs-body-font-family: 'Inter', var(--khmer);
+  --bs-body-font-size: 0.9375rem;
+  --bs-body-line-height: 1.6; /* Khmer stacked consonants need extra room */
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--ink);
+  --bs-border-radius-xl: 1.25rem;
+}
+
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; }
+
+.font-khmer { font-family: var(--khmer); }
+.text-accent { color: var(--accent) !important; }
+.text-muted-warm { color: var(--muted) !important; }
+
+/* <BButton variant="accent"> */
+.btn-accent {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--accent-hover);
+  --bs-btn-hover-border-color: var(--accent-hover);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--accent-hover);
+  --bs-btn-active-border-color: var(--accent-hover);
+  --bs-btn-focus-shadow-rgb: 224, 138, 44;
+}
+
+.fade-enter-active, .fade-leave-active { transition: opacity 0.25s, transform 0.25s; }
+.fade-enter-from, .fade-leave-to { opacity: 0; transform: translateY(8px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

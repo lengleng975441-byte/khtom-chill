@@ -13,10 +13,47 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment files
+# Environment files (secrets)
 .env
 .env.*
+*.env
 !.env.example
+
+# Secrets, keys & credentials
+secrets/
+secret/
+*.secret
+*.secrets
+*secret*.json
+*credentials*.json
+credentials*
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+id_rsa*
+id_ed25519*
+*.ppk
+.npmrc
+.netrc
+auth.json
+config.local.*
+*.local
+*.local.*
+
+# Backups & database dumps (may contain data)
+*.bak
+*.backup
+*.sql
+*.sqlite
+*.db
+*.dump
 
 # Vite cache
 .vite/
